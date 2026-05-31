@@ -1,0 +1,141 @@
+[
+  {
+    "condition": "Heart Attack (Myocardial Infarction)",
+    "keywords": ["heart attack", "chest pain", "cardiac arrest", "heart stopped"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "Call emergency services IMMEDIATELY (112 or 108 in India)",
+      "Have the person sit down and rest in a comfortable position (semi-upright)",
+      "If not allergic to aspirin, have them chew one adult aspirin (325mg) or four baby aspirins",
+      "Loosen any tight clothing around the chest",
+      "If the person becomes unconscious and stops breathing, begin CPR: 30 chest compressions followed by 2 rescue breaths",
+      "If an AED (automated external defibrillator) is available, use it following the voice prompts",
+      "Do NOT leave the person alone. Stay with them until emergency help arrives"
+    ],
+    "do_not": ["Do NOT let the person drive themselves to the hospital", "Do NOT give them anything to eat or drink other than aspirin", "Do NOT delay calling emergency services"]
+  },
+  {
+    "condition": "Stroke",
+    "keywords": ["stroke", "face drooping", "arm weakness", "speech difficulty", "sudden numbness", "paralysis"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "Use FAST to confirm stroke: Face drooping, Arm weakness, Speech difficulty, Time to call 112",
+      "Call emergency services IMMEDIATELY (112 or 108)",
+      "Note the EXACT time symptoms started — this is critical for treatment decisions",
+      "Keep the person comfortable and still. Have them lie on their side with head slightly elevated",
+      "Do NOT give them food, water, or any medication (including aspirin — it could worsen bleeding strokes)",
+      "Monitor breathing and consciousness. Be prepared to perform CPR if they stop breathing",
+      "Reassure the person and keep them calm while waiting for help"
+    ],
+    "do_not": ["Do NOT give aspirin (unlike heart attack)", "Do NOT let the person fall asleep without medical evaluation", "Do NOT give food or water — swallowing may be impaired"]
+  },
+  {
+    "condition": "Severe Allergic Reaction (Anaphylaxis)",
+    "keywords": ["allergic shock", "anaphylaxis", "can't breathe allergic", "throat swelling", "severe allergy"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "Call emergency services IMMEDIATELY (112 or 108)",
+      "If the person has an epinephrine auto-injector (EpiPen), help them use it immediately — inject into outer thigh",
+      "Have the person lie flat with legs elevated. If having breathing difficulty, let them sit upright",
+      "Remove the trigger if possible (e.g., remove bee stinger by scraping, not squeezing)",
+      "If breathing stops, begin CPR immediately",
+      "A second dose of epinephrine can be given after 5-15 minutes if no improvement",
+      "Even if symptoms improve after epinephrine, GO TO THE HOSPITAL — delayed reactions can occur"
+    ],
+    "do_not": ["Do NOT give oral medications if having difficulty swallowing", "Do NOT leave the person alone", "Do NOT assume symptoms won't return — biphasic reactions happen"]
+  },
+  {
+    "condition": "Seizure / Convulsion",
+    "keywords": ["seizure", "convulsion", "fitting", "epileptic"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "Stay calm and time the seizure — note when it starts",
+      "Clear the area of hard or sharp objects to prevent injury",
+      "Place the person on their side (recovery position) to prevent choking",
+      "Put something soft under their head (folded jacket, pillow)",
+      "Do NOT put anything in their mouth — they will NOT swallow their tongue",
+      "Do NOT try to hold them down or restrain their movements",
+      "After the seizure stops, stay with them and speak calmly as they recover",
+      "Call emergency services if: seizure lasts more than 5 minutes, person doesn't regain consciousness, another seizure follows immediately, person is injured, pregnant, or diabetic, or it's their first seizure"
+    ],
+    "do_not": ["Do NOT put anything in their mouth", "Do NOT restrain the person", "Do NOT give food or water until fully conscious"]
+  },
+  {
+    "condition": "Choking",
+    "keywords": ["choking", "can't breathe food", "something stuck throat", "airway blocked"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "If the person can cough forcefully, encourage them to keep coughing to dislodge the object",
+      "If unable to cough, speak, or breathe: Stand behind them and perform the Heimlich maneuver",
+      "Make a fist with one hand, place it above the navel, grasp with other hand",
+      "Perform quick, upward abdominal thrusts. Repeat until object is expelled",
+      "For pregnant women or obese individuals: perform chest thrusts instead",
+      "If the person becomes unconscious: lower them to the ground, call 112, begin CPR",
+      "For infants under 1 year: give 5 back blows followed by 5 chest thrusts"
+    ],
+    "do_not": ["Do NOT perform blind finger sweeps", "Do NOT give water to someone who is choking", "Do NOT slap the person on the back if they can still cough (only if unable to cough)"]
+  },
+  {
+    "condition": "Severe Bleeding",
+    "keywords": ["severe bleeding", "heavy bleeding", "blood won't stop", "deep cut", "arterial bleeding"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "Call emergency services (112 or 108) for severe or uncontrollable bleeding",
+      "Apply direct, firm pressure to the wound using a clean cloth, bandage, or clothing",
+      "If blood soaks through, add more layers on top — do NOT remove the original cloth",
+      "If possible, elevate the injured area above the level of the heart",
+      "For limb injuries where direct pressure fails, apply a tourniquet 2-3 inches above the wound",
+      "Keep the person warm and lying down to prevent shock",
+      "Monitor for signs of shock: pale skin, rapid breathing, confusion, weakness"
+    ],
+    "do_not": ["Do NOT remove objects embedded in a wound — stabilize them in place", "Do NOT remove blood-soaked bandages — add more on top", "Do NOT apply a tourniquet around the neck, head, or torso"]
+  },
+  {
+    "condition": "Poisoning / Overdose",
+    "keywords": ["poisoning", "overdose", "swallowed poison", "drug overdose", "toxic"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "Call Poison Control (1800-11-6117 in India) or emergency services (112) immediately",
+      "Try to identify what was ingested, how much, and when — bring the container to the hospital",
+      "If the person is conscious and alert, do NOT induce vomiting unless specifically instructed by Poison Control",
+      "If the poison is on the skin, remove contaminated clothing and rinse skin with water for 15-20 minutes",
+      "If poison is in the eyes, flush with clean water for 15-20 minutes",
+      "If the person is unconscious, place in recovery position and monitor breathing",
+      "If breathing stops, begin CPR. Be careful of chemical contamination around the mouth"
+    ],
+    "do_not": ["Do NOT induce vomiting unless directed by medical professionals", "Do NOT give anything by mouth to an unconscious person", "Do NOT try to neutralize poison with another substance"]
+  },
+  {
+    "condition": "Suicidal Thoughts / Self-Harm",
+    "keywords": ["suicidal", "suicide", "kill myself", "self harm", "want to die", "end my life", "don't want to live"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "🆘 CRISIS HELPLINES — Call immediately:",
+      "• iCALL: 9152987821",
+      "• Vandrevala Foundation: 1860-2662-345 (24/7)",
+      "• AASRA: 9820466726",
+      "• Emergency Services: 112",
+      "You are NOT alone. Help is available right now.",
+      "If someone else is in danger: Stay with them, remove access to harmful means (medications, sharp objects), call emergency services",
+      "Listen without judgment. Don't argue or minimize their feelings.",
+      "This is a medical emergency — professional help is critical"
+    ],
+    "do_not": ["Do NOT leave the person alone", "Do NOT promise to keep suicidal plans secret", "Do NOT judge, argue, or tell them they have 'nothing to worry about'"]
+  },
+  {
+    "condition": "Difficulty Breathing / Respiratory Distress",
+    "keywords": ["can't breathe", "cannot breathe", "difficulty breathing", "shortness of breath severe", "gasping", "not breathing"],
+    "severity": "EMERGENCY",
+    "first_aid": [
+      "Call emergency services (112 or 108) immediately if breathing difficulty is severe",
+      "Help the person sit upright — this opens the airways and makes breathing easier",
+      "If they have prescribed medication (inhaler for asthma, EpiPen for allergy), help them use it",
+      "Loosen any tight clothing around the chest and neck",
+      "Keep the person calm — panic worsens breathing difficulty",
+      "If they are hyperventilating, coach slow breathing: inhale for 4 counts, hold for 4, exhale for 4",
+      "If breathing stops, begin CPR immediately",
+      "Monitor for blue lips/fingernails (cyanosis) — this indicates dangerously low oxygen"
+    ],
+    "do_not": ["Do NOT give food or water", "Do NOT let the person lie flat if they are struggling to breathe", "Do NOT leave them alone"]
+  }
+]
